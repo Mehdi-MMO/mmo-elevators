@@ -22,8 +22,8 @@ Config.elevators = {
     {
         id = "delperroheights",
         floor = 2,
-        coords = vector3(-1500, -525.9, 69.55),
-        heading = 31.4
+        coords = vector3(-1449.95, -525.8, 56.94),
+        heading = 34
     }, 
     {
         id = "delperroheights",
