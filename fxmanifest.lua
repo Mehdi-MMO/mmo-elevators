@@ -4,7 +4,7 @@ lua54 'yes'
 
 title "MMO-ELEVATORS"
 author "mehdimmo"
-version '1.3.0'
+version '1.4.0'
 
 client_script 'client.lua'
 server_script 'versionchecker.lua'
